@@ -4,7 +4,7 @@
 ### インターフェース
 「何か」と「何か」をつなぐもの。
 <details>
-<summry>具体例<## /summry>
+<summary>具体例</summary>
 ##### ハードウェアインターフェース
 * USB
 * HDMI、DVI
