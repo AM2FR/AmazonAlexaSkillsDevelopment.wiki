@@ -1,5 +1,5 @@
 # APIってなんだ…
-> **「Application Programming Interface」**の略。<br>アプリケーションをプログラミングするためのインターフェース。
+> 「Application Programming Interface」の略。<br>アプリケーションをプログラミングするためのインターフェース。
 
 ### インターフェース
 「何か」と「何か」をつなぐもの。
