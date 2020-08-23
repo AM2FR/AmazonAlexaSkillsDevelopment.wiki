@@ -1,5 +1,5 @@
 # APIってなんだ…
-> 「Application Programming Interface」の略。<br>アプリケーションをプログラミングするためのインターフェース。
+> **「Application Programming Interface」**の略。<br>アプリケーションをプログラミングするためのインターフェース。
 
 ### インターフェース
 「何か」と「何か」をつなぐもの。
@@ -14,5 +14,6 @@
 * 有線LAN
 * 無線LAN
 </details>
+<br>
 ## つまり
 「アプリケーション、ソフトウェア」と「プログラム」をつなぐもの。
